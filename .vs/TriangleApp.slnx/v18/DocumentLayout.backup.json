@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\project\\vs\\TriangleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79D78002-FBF9-47C9-94B8-BAD48E7C7ED8}|TriangleApp\\TriangleApp.csproj|f:\\project\\vs\\triangleapp\\triangleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79D78002-FBF9-47C9-94B8-BAD48E7C7ED8}|TriangleApp\\TriangleApp.csproj|solutionrelative:triangleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\project\\vs\\TriangleApp\\TriangleApp\\Program.cs",
+              "RelativeDocumentMoniker": "TriangleApp\\Program.cs",
+              "ToolTip": "F:\\project\\vs\\TriangleApp\\TriangleApp\\Program.cs*",
+              "RelativeToolTip": "TriangleApp\\Program.cs*",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAUwEUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:55:55.093Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
