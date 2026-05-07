@@ -17,3 +17,4 @@ F:\project\vs\TriangleApp\TriangleApp\obj\Debug\net10.0\refint\TriangleApp.dll
 F:\project\vs\TriangleApp\TriangleApp\obj\Debug\net10.0\TriangleApp.pdb
 F:\project\vs\TriangleApp\TriangleApp\obj\Debug\net10.0\TriangleApp.genruntimeconfig.cache
 F:\project\vs\TriangleApp\TriangleApp\obj\Debug\net10.0\ref\TriangleApp.dll
+F:\project\vs\TriangleApp\TriangleApp\obj\Debug\net10.0\TriangleApp.sourcelink.json

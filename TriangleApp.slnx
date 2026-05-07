@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="TriangleApp/TriangleApp.csproj" />
+  <Project Path="TriangleCalculatorTests/TriangleCalculatorTests.csproj" Id="36028c50-1161-4212-83fb-e351024a5465" />
 </Solution>
