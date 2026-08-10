@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "F:\\project\\vs\\TriangleApp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36028C50-1161-4212-83FB-E351024A5465}|TriangleCalculatorTests\\TriangleCalculatorTests.csproj|f:\\project\\vs\\triangleapp\\trianglecalculatortests\\trianglecalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36028C50-1161-4212-83FB-E351024A5465}|TriangleCalculatorTests\\TriangleCalculatorTests.csproj|solutionrelative:trianglecalculatortests\\trianglecalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7AC9A9-963C-1983-E39B-C9C0C956110E}|TriangleApp\\TriangleApp.csproj|f:\\project\\vs\\triangleapp\\triangleapp\\trianglecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7AC9A9-963C-1983-E39B-C9C0C956110E}|TriangleApp\\TriangleApp.csproj|solutionrelative:triangleapp\\trianglecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7AC9A9-963C-1983-E39B-C9C0C956110E}|TriangleApp\\TriangleApp.csproj|f:\\project\\vs\\triangleapp\\triangleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7AC9A9-963C-1983-E39B-C9C0C956110E}|TriangleApp\\TriangleApp.csproj|solutionrelative:triangleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -9,15 +22,58 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TriangleCalculatorTests.cs",
+              "DocumentMoniker": "F:\\project\\vs\\TriangleApp\\TriangleCalculatorTests\\TriangleCalculatorTests.cs",
+              "RelativeDocumentMoniker": "TriangleCalculatorTests\\TriangleCalculatorTests.cs",
+              "ToolTip": "F:\\project\\vs\\TriangleApp\\TriangleCalculatorTests\\TriangleCalculatorTests.cs",
+              "RelativeToolTip": "TriangleCalculatorTests\\TriangleCalculatorTests.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAkwMYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T17:16:57.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TriangleCalculator.cs",
+              "DocumentMoniker": "F:\\project\\vs\\TriangleApp\\TriangleApp\\TriangleCalculator.cs",
+              "RelativeDocumentMoniker": "TriangleApp\\TriangleCalculator.cs",
+              "ToolTip": "F:\\project\\vs\\TriangleApp\\TriangleApp\\TriangleCalculator.cs",
+              "RelativeToolTip": "TriangleApp\\TriangleCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T16:44:43.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\project\\vs\\TriangleApp\\TriangleApp\\Program.cs",
+              "RelativeDocumentMoniker": "TriangleApp\\Program.cs",
+              "ToolTip": "F:\\project\\vs\\TriangleApp\\TriangleApp\\Program.cs",
+              "RelativeToolTip": "TriangleApp\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:16:43.512Z",
+              "EditorCaption": ""
             }
           ]
         }
